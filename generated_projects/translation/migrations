@@ -1,0 +1,7 @@
+# This is a directory for database migration scripts
+# It will be populated by Alembic when you run:
+# alembic init migrations
+# and subsequent migration commands
+
+# No file content to generate since this is a directory
+# Actual migration files will be created by Alembic during runtime

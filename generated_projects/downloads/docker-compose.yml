@@ -1,0 +1,28 @@
+version: '3'
+services:
+  app:
+    build: .
+    environment:
+      - DATABASE_HOST=database
+      - DATABASE_PORT=5432
+      - DATABASE_USER=postgres
+      - DATABASE_PASSWORD=postgres
+      - DATABASE_NAME=downloads
+    ports:
+      - "8000:8000"
+    depends_on:
+      - database
+    volumes:
+      - .:/app
+
+  database:
+    image: postgres
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=downloads
+    volumes:
+      - downloads-db:/var/lib/postgresql/data
+
+volumes:
+  downloads-db:

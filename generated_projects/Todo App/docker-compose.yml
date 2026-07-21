@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    depends_on:
+      - db
+    environment:
+      - DATABASE_URL=sqlite:///./sql_app.db
+
+  db:
+    image: sqlite:latest
+    volumes:
+      - sqlite_data:/var/lib/sqlite
+
+volumes:
+  sqlite_data:

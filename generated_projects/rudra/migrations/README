@@ -1,0 +1,33 @@
+# Database Migrations Guide
+
+This directory contains Alembic database migration scripts for the rudra hotel management application. 
+
+## Getting Started
+
+1. Ensure PostgreSQL is running and configured in .env
+2. Run migrations using: `alembic upgrade head`
+
+## Creating New Migrations
+
+1. After modifying models in app/models.py, create a new migration:
+   `alembic revision --autogenerate -m "description_of_changes"`
+
+2. Review the generated migration script before applying
+
+## Common Commands
+
+- `alembic current` - Show current revision
+- `alembic history` - Show migration history
+- `alembic upgrade <revision>` - Upgrade to specific revision
+- `alembic downgrade <revision>` - Downgrade to specific revision
+
+## Best Practices
+
+1. Always test migrations in a development environment first
+2. Never modify migration files after they've been applied to production
+3. Include both upgrade and downgrade methods in each migration
+4. Document schema changes in commit messages
+
+## Version Control
+
+All migration files should be committed to version control. Never delete old migration files.

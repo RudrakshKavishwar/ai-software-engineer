@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yoyo - Weather App</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>yoyo Weather</h1>
+        <div class="search-container">
+            <input type="text" id="locationInput" placeholder="Enter city name">
+            <button id="searchBtn">Search</button>
+        </div>
+        <div id="weatherResult" class="weather-card">
+            <div class="weather-header">
+                <h2 id="cityName">City Name</h2>
+                <p id="currentDate">Today's Date</p>
+            </div>
+            <div class="weather-content">
+                <div class="weather-icon">
+                    <img id="weatherIcon" src="" alt="Weather Icon">
+                </div>
+                <div class="weather-details">
+                    <p id="temperature">--°C</p>
+                    <p id="weatherDescription">Weather Description</p>
+                    <div class="weather-stats">
+                        <p>Humidity: <span id="humidity">--%</span></p>
+                        <p>Wind: <span id="windSpeed">-- km/h</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
